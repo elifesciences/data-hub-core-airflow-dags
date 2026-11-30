@@ -9,6 +9,10 @@ updates:
     # 10.17.1 crashes the Airflow scheduler (apache/airflow#67813); fix ships in 10.18.0
     - dependency-name: "apache-airflow-providers-cncf-kubernetes"
       versions: [">= 10.17.1, < 10.18.0"]
+    # newer fastapi/cadwyn crash the Airflow 3.2.2 api-server and dag-processor
+    # (TITerminalStatePayload discriminator error); remove when upgrading Airflow
+    - dependency-name: "fastapi"
+    - dependency-name: "cadwyn"
   groups:
     boto-group:
       patterns:
