@@ -27,3 +27,7 @@ updates:
       patterns:
         - "apache-airflow"
         - "apache-airflow-providers-celery"
+    fastapi-group:
+      patterns:
+        - "fastapi"
+        - "cadwyn"
