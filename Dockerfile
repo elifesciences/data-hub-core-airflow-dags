@@ -1,8 +1,6 @@
-FROM apache/airflow:3.1.3-python3.10
+FROM apache/airflow:3.4.1-python3.12
 
 USER root
-
-RUN sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 467B942D3A79BD29
 
 RUN apt-get update \
   && apt-get install sudo gcc -yqq \
