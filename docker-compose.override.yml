@@ -60,7 +60,7 @@ services:
         environment:
             - DEPLOYMENT_ENV=${DATA_HUB_DEPLOYMENT_ENV}
             - GOOGLE_APPLICATION_CREDENTIALS=/tmp/credentials.json
-            - PYTHONPATH=/home/airflow/.local/lib/python3.8/site-packages
+            - PYTHONPATH=/home/airflow/.local/lib/python3.12/site-packages
         user: 0:0
 
     test-ftpserver:

@@ -1,5 +1,5 @@
-apache-airflow[crypto,celery,postgres,jdbc,ssh]==3.2.2
-apache-airflow-providers-celery==3.24.1
+apache-airflow[crypto,celery,postgres,jdbc,ssh]==3.4.1
+apache-airflow-providers-celery==4.0.1
 backoff==2.2.1
 bigquery-schema-generator==1.6.1
 bigquery-views-manager==1.0.20
@@ -29,5 +29,5 @@ MarkupSafe==3.0.4
 Jinja2==3.1.6
 urllib3>=2.8.1, <2.9
 typing-extensions==4.16.0
-fastapi==0.143.3
-cadwyn==7.4.0
+fastapi==0.165.2
+cadwyn==9.1.0
